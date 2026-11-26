@@ -1,0 +1,16 @@
+{"kind": "coverage", "source": "drain", "ref": "cal-95", "rev": 1, "start": 99, "end": 2050}
+{"kind": "event", "source": "rain", "id": "rain-2", "rev": 1, "at": 100, "observed": "3"}
+{"kind": "event", "source": "drain", "id": "wet-1", "rev": 1, "at": 180, "observed": "13", "empty": false}
+{"kind": "event", "source": "drain", "id": "wet-2", "rev": 1, "at": 700, "observed": "16", "empty": false}
+{"kind": "event", "source": "drain", "id": "wet-3", "rev": 1, "at": 800, "observed": "20", "empty": false}
+{"kind": "event", "source": "rain_side", "id": "rain-R", "rev": 1, "at": 120, "observed": "1"}
+{"kind": "event", "source": "side", "id": "S1", "rev": 1, "at": 240, "observed": "14", "empty": false}
+{"kind": "event", "source": "side", "id": "S2", "rev": 1, "at": 850, "observed": "15", "empty": false}
+{"kind": "frontier", "source": "drain", "through": 2000}
+{"kind": "frontier", "source": "rain", "through": 2000}
+{"kind": "frontier", "source": "rain_side", "through": 2000}
+{"kind": "coverage", "source": "side", "ref": "side-raw", "rev": 1, "start": 120, "end": 2000}
+{"kind": "frontier", "source": "side", "through": 2000}
+{"kind": "coverage", "source": "drain", "ref": "cal-95", "rev": 2, "start": 99, "end": 780}
+{"kind": "event", "source": "drain", "id": "wet-2", "rev": 2, "at": 700, "observed": "7", "empty": true}
+{"kind": "frontier", "source": "drain", "through": 2300}

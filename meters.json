@@ -1,0 +1,50 @@
+{
+  "rain": [
+    {
+      "from": 0,
+      "until": null,
+      "segment": "D-1",
+      "gain": "1",
+      "offset": "0",
+      "basis": "rain-D1"
+    }
+  ],
+  "drain": [
+    {
+      "from": 0,
+      "until": 800,
+      "segment": "D-1",
+      "gain": "1",
+      "offset": "0",
+      "basis": "survey-1"
+    },
+    {
+      "from": 800,
+      "until": null,
+      "segment": "D-1",
+      "gain": "0.5",
+      "offset": "1",
+      "basis": "survey-2"
+    }
+  ],
+  "rain_side": [
+    {
+      "from": 0,
+      "until": null,
+      "segment": "D-2",
+      "gain": "1",
+      "offset": "0",
+      "basis": "rain-D2"
+    }
+  ],
+  "side": [
+    {
+      "from": 0,
+      "until": null,
+      "segment": "D-2",
+      "gain": "1",
+      "offset": "0",
+      "basis": "survey-side"
+    }
+  ]
+}

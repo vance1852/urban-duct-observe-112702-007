@@ -1,0 +1,5 @@
+rule rain_seen by segment = seen(rain, observed > 0) or seen(rain_side, observed > 0)
+rule check_drain by segment = within(use(rain_seen), drain, calibrated >= 10, 1800, 2) or within(use(rain_seen), side, calibrated >= 10, 1800, 2)
+rule no_empty by segment = absent(use(rain_seen), drain, empty == true, 900)
+rule nearby_rise by segment = both(use(check_drain), neighbor(use(check_drain)), 600)
+rule inspect by segment = both(use(no_empty), use(nearby_rise), 1200)

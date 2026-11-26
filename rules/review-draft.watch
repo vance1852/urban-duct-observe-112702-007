@@ -1,0 +1,2 @@
+rule check_again by segment = then(use(waiting), seen(drain, calibrated > 10), 600)
+rule waiting by segment = absent(use(check_again), drain, empty == true, 1200)
